@@ -1,6 +1,6 @@
 The MIT License (MIT)
 
-Copyright (c) 2026 bardiba (https://codepen.io/editor/bardiba/pen/01a26b97-726a-7eae-8673-92bc9b6a2a34)
+Copyright (c) 2026 bardiba (https://codepen.io/editor/bardiba/pen/01a277a6-9b1f-777d-990d-3c655ee90aa6)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

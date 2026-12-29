@@ -4,84 +4,97 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="./style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>student Registration</title>
-  </head>  <body>    <h1>Student Registration Form</h1>
-  <form action="#" method="post">
+    <meta name="description" content="A webpage about my favorite things.">
+<meta name="author" content="Alapafuja Barakat">
+    <title>My Favorite Things</title>
+    <link rel="icon" href="https://commons.wikimedia.org/wiki/Special:Redirect/file/Red-simple-heart-icon-transparent-background.png">
+  </head>
+  <body>
+    <header>
+  <h1>My favorite things</h1>
+    <nav>
+    <a href="#hobbies">My Hobbies</a>
+    <a href="#goals">My Goals</a>
+    <a href="#food">My Favorite Foods</a>
+    </nav>
+    </header>
+    
+      <main>
+      
+    <!-- My hobbies section-->
+        <section id="hobbies">
+    <h2> My hobbies</h2>
+    <p>
+      My hobbies are listening to music, watching movies, exploring <strong>technology</strong> and learning about different things.
+    </p>
+    <ul>
+      <li> Listening to Music</li>
+      <li>Watching Movies</li>
+      <li>Exploring Technology</li>      <li>Learning About Diffrient Things</li>
+    </ul>        </section>
+    <hr>
 
-    <fieldset>
+        <!-- My goals section -->
+        <section id="goals">
+    <h2> My Goals</h2>
+    <p>I want to <em>become financially stable,</em> succeed in my technology career, graduate from university with a good CGPA and <mark>build a successful business.</mark></p>
+    <ol>
+      <li>Succeed in my technology career.</li>
+      <li>Become financially stable.</li>
+      <li>Graduate from university with a good CGPA.</li>
+      <li>Build a successful business.</li>
+    </ol>
+        </section>
+    <hr>
 
-        <legend>Student Details</legend>
+        <!-- My favorite foods section -->
+        <section id="favorite food">
+    <h2> My Favorite Foods</h2>
+<p>I enjoy eating different delicious meals, especially rice, chicken and traditional Nigerian dishes.</p>
 
-        <label for="fullname">Full Name:</label>
-        <br>
-        <input type="text" id="fullname" name="fullname" required>
+<ul>
+  <li>Rice
+    <ul>
+      <li>Jollof rice</li>
+      <li>Fried rice</li>
+      <li>Coconut rice</li>
+    </ul>
+  </li>
+  <li>Chicken</li>
+  <li>Indomine</li>
+  <li>Spagetti</li>
+</ul>
+        </section>
+<hr>
 
-      <br><br>
+        <!-- About me article -->
+<article>
+    <h2>About Me</h2>
+    <p>My name is Barakat. I am a student who enjoys learning new things and exploring different areas of technology.</p>
 
-<label for="email">Email:</label>
-<br>
-<input type="email" id="email" name="email" required>
-      <br><br>
+    <p>I have a passion for creativity, technology and personal development. I enjoy listening to music, watching movies and discovering new ideas.</p>
 
-<label for="password">Password:</label>
-<br>
-<input type="password" id="password" name="password" placeholder="Enter your password" required>
+    <p>My goal is to develop my skills, achieve academic success and build a successful career in the future.</p>
+</article>
 
-      <br><br>
+        <!-- Additional information -->
+<aside>
+    <h3>Quick Facts About Me</h3>
+    <ul>
+        <li>I enjoy learning technology.</li>
+        <li>I love listening to music.</li>
+        <li>I enjoy creative activities.</li>
+        <li>I believe in personal development.</li>
+    </ul>
+</aside>
+      </main>
 
-<label for="dob">Date of Birth:</label>
-<br><input type="date" id="dob" name="dob" required>
-      <br><br>
 
-<label>Gender:</label>
-<br>
-
-<input type="radio" id="male" name="gender" value="Male" required>
-<label for="male">Male</label>
-
-<br>
-
-<input type="radio" id="female" name="gender" value="Female">
-<label for="female">Female</label>
-
-      <br><br>
-<label for="course">Choose Your Course:</label>
-<br>
-<select id="course" name="course">
-    <option value="">-- Select Your Course --</option>
-    <option value="HTML">HTML</option>
-    <option value="CSS">CSS</option>
-    <option value="JavaScript">JavaScript</option>
-</select>
-      <br><br>
-
-<label>Interests:</label>
-<br>
-
-<input type="checkbox" id="coding" name="interests" value="Coding">
-<label for="coding">Coding</label>
-<br>
-
-<input type="checkbox" id="reading" name="interests" value="Reading">
-<label for="reading">Reading</label>
-<br>
-
-<input type="checkbox" id="designing" name="interests" value="Designing">
-<label for="designing">Designing</label>
-
-      <br><br>
-
-<label for="message">Message:</label>
-<br>
-<textarea id="message" name="message" placeholder="Write your message here" maxlength="500"></textarea>
-    </fieldset>
-
-<br><br>
-
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
-  </form>
-
+    <!-- Footer section -->
+<footer>
+    <p>Created by Barakat</p>
+    <p>&copy; 2026 All Rights Reserved.</p>
+</footer>
     <script src="./script.js"></script>
   </body>
 </html>
