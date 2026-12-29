@@ -1,6 +1,6 @@
-# Day 1 challenge
+# Day 2 challenge
 
 A Pen created on CodePen.
 
-Original URL: [https://codepen.io/editor/bardiba/pen/01a25574-7231-751d-ae99-5aba9324c1ee](https://codepen.io/editor/bardiba/pen/01a25574-7231-751d-ae99-5aba9324c1ee).
+Original URL: [https://codepen.io/editor/bardiba/pen/01a25590-39ff-728b-acb5-872acc42ab17](https://codepen.io/editor/bardiba/pen/01a25590-39ff-728b-acb5-872acc42ab17).
 
