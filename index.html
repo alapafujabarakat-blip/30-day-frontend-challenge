@@ -4,80 +4,84 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="./style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Weekly TimeTable </title>
-  </head>
-  <body>
-  <table border="1">
-  <caption>My Weekly Clas TimeTable</caption>
-  
-  <thead>
-    <tr>
-        <th scope="col">Time</th>
-        <th scope="col">Monday</th>
-        <th scope="col">Tuesday</th>
-        <th scope="col">Wednesday</th>
-        <th scope="col">Thursday</th>
-        <th scope="col">Friday</th>
-    </tr>
-  </thead>
+    <title>student Registration</title>
+  </head>  <body>    <h1>Student Registration Form</h1>
+  <form action="#" method="post">
 
-  <tbody>
-    <tr>
-        <th scope="row">9:00 - 10:00</th>
-        <td>HTML</td>
-        <td>Mathematics</td>
-        <td>Biochemistry</td>
-        <td>Microbiology</td>
-        <td>Statistics</td>
-    </tr>
+    <fieldset>
 
-    <tr>
-    <th scope="row">10:00 - 11:00</th>
-    <td>Mathematics</td>
-    <td>Statistics</td>
-    <td>Microbiology</td>
-    <td>Biochemistry</td>
-    <td>Computer Studies</td>
-    </tr>
+        <legend>Student Details</legend>
 
-    <tr>
-    <th scope="row">11:00 - 12:00</th>
-    <td>Philosophy</td>
-    <td>Entrepreneurship</td>
-    <td>GST</td>
-    <td>Mathematics</td>
-    <td>Biochemistry</td>
-    </tr>
+        <label for="fullname">Full Name:</label>
+        <br>
+        <input type="text" id="fullname" name="fullname" required>
 
-    <tr>
-    <th scope="row">12:00 - 1:00</th>
-    <td colspan="5">LUNCH BREAK</td>
-    </tr>
+      <br><br>
 
-    <tr>
-    <th scope="row">1:00 - 2:00</th>
-    <td>AI and Machine Learning</td>
-    <td rowspan="2">Food Chemistry</td>
-    <td>Unit Operation</td>
-    <td>Thermodynamics</td>
-    <td>Food Additives</td>
-    </tr>
+<label for="email">Email:</label>
+<br>
+<input type="email" id="email" name="email" required>
+      <br><br>
 
-    <tr>
-    <th scope="row">2:00 - 3:00</th>
-    <td>Food Engineering</td>
-    <td>Food Packaging</td>
-    <td>Introduction to Data Handling and Quality Control</td>
-    <td>General Cultural Practice</td>
-    </tr>
-  </tbody>
+<label for="password">Password:</label>
+<br>
+<input type="password" id="password" name="password" placeholder="Enter your password" required>
 
-    <tfoot>
-    <tr>
-        <td colspan="6">300 Level – Weekly Class Timetable</td>
-    </tr>
-    </tfoot
-  </table>
+      <br><br>
+
+<label for="dob">Date of Birth:</label>
+<br><input type="date" id="dob" name="dob" required>
+      <br><br>
+
+<label>Gender:</label>
+<br>
+
+<input type="radio" id="male" name="gender" value="Male" required>
+<label for="male">Male</label>
+
+<br>
+
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+
+      <br><br>
+<label for="course">Choose Your Course:</label>
+<br>
+<select id="course" name="course">
+    <option value="">-- Select Your Course --</option>
+    <option value="HTML">HTML</option>
+    <option value="CSS">CSS</option>
+    <option value="JavaScript">JavaScript</option>
+</select>
+      <br><br>
+
+<label>Interests:</label>
+<br>
+
+<input type="checkbox" id="coding" name="interests" value="Coding">
+<label for="coding">Coding</label>
+<br>
+
+<input type="checkbox" id="reading" name="interests" value="Reading">
+<label for="reading">Reading</label>
+<br>
+
+<input type="checkbox" id="designing" name="interests" value="Designing">
+<label for="designing">Designing</label>
+
+      <br><br>
+
+<label for="message">Message:</label>
+<br>
+<textarea id="message" name="message" placeholder="Write your message here" maxlength="500"></textarea>
+    </fieldset>
+
+<br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+  </form>
+
     <script src="./script.js"></script>
   </body>
 </html>
