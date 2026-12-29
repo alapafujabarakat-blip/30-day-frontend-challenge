@@ -4,52 +4,80 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="./style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Media Page</title>
+    <title>My Weekly TimeTable </title>
   </head>
   <body>
-  <h1>My Media Gallery</h1>
-<p>Welcome to my collection of pictures, audio and videos.</p>
+  <table border="1">
+  <caption>My Weekly Clas TimeTable</caption>
+  
+  <thead>
+    <tr>
+        <th scope="col">Time</th>
+        <th scope="col">Monday</th>
+        <th scope="col">Tuesday</th>
+        <th scope="col">Wednesday</th>
+        <th scope="col">Thursday</th>
+        <th scope="col">Friday</th>
+    </tr>
+  </thead>
 
-     <h2>My Favourite Picture</h2>
+  <tbody>
+    <tr>
+        <th scope="row">9:00 - 10:00</th>
+        <td>HTML</td>
+        <td>Mathematics</td>
+        <td>Biochemistry</td>
+        <td>Microbiology</td>
+        <td>Statistics</td>
+    </tr>
 
-<figure>
-    <a href="https://www.w3schools.com/html/img_girl.jpg" target="_blank">
-        <img src="https://www.w3schools.com/html/img_girl.jpg" alt="A girl wearing a jacket" width="400">
-    </a>
+    <tr>
+    <th scope="row">10:00 - 11:00</th>
+    <td>Mathematics</td>
+    <td>Statistics</td>
+    <td>Microbiology</td>
+    <td>Biochemistry</td>
+    <td>Computer Studies</td>
+    </tr>
 
-    <figcaption>A girl wearing a jacket.</figcaption>
-</figure>
+    <tr>
+    <th scope="row">11:00 - 12:00</th>
+    <td>Philosophy</td>
+    <td>Entrepreneurship</td>
+    <td>GST</td>
+    <td>Mathematics</td>
+    <td>Biochemistry</td>
+    </tr>
 
-    <h2>My Favourite Audio</h2>
+    <tr>
+    <th scope="row">12:00 - 1:00</th>
+    <td colspan="5">LUNCH BREAK</td>
+    </tr>
 
-<audio controls>
-    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
-    Your browser does not support audio.
-</audio>
+    <tr>
+    <th scope="row">1:00 - 2:00</th>
+    <td>AI and Machine Learning</td>
+    <td rowspan="2">Food Chemistry</td>
+    <td>Unit Operation</td>
+    <td>Thermodynamics</td>
+    <td>Food Additives</td>
+    </tr>
 
-    <h2>My Favourite Video</h2>
+    <tr>
+    <th scope="row">2:00 - 3:00</th>
+    <td>Food Engineering</td>
+    <td>Food Packaging</td>
+    <td>Introduction to Data Handling and Quality Control</td>
+    <td>General Cultural Practice</td>
+    </tr>
+  </tbody>
 
-<figure>
-    <video width="320" height="240" controls>
-        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <figcaption>A short video clip.</figcaption>
-</figure>
-    
-   <h2>My Favourite YouTube Video</h2>
-
-<iframe
-    width="400"
-    height="250"
-    src="https://www.youtube.com/embed/ScMzIvxBSi4"
-    title="YouTube video player"
-    allowfullscreen>
-</iframe>
-
-
-    
+    <tfoot>
+    <tr>
+        <td colspan="6">300 Level – Weekly Class Timetable</td>
+    </tr>
+    </tfoot
+  </table>
     <script src="./script.js"></script>
   </body>
 </html>
